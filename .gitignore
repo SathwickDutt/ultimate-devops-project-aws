@@ -1,0 +1,38 @@
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.secret
+*.secrets
+secrets.*
+
+# Terraform state and local working data
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.json.example
+.terraform/
+*.tflock
+*.state
+*.state.*
+statefile
+statefile.*
+crash.log
+crash.*.log
+
+# Private keys and certificates/credentials
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local cloud and cluster credentials
+.aws/
+.kube/
+.ssh/
+credentials
+kubeconfig
+*.kubeconfig
